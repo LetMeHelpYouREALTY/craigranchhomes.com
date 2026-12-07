@@ -306,3 +306,62 @@ export const MARKET_DATA_FAQS: ReadonlyArray<FaqItem> = [
       'Market pages refresh on a regular cadence and should be confirmed with live MLS comps before you price or offer. Call (702) 820-5408 for an address-level update.',
   },
 ];
+
+export const AS_IS_SALE_FAQS: ReadonlyArray<FaqItem> = [
+  {
+    question: 'Can I sell a Craig Ranch home as-is?',
+    answer:
+      'Yes. As-is marketing in Craig Ranch still needs clear disclosures, honest photos, and a price that reflects repair scope. Dr. Jan Duffy positions the listing for buyers who can close without a long repair list. Call (702) 820-5408.',
+  },
+  {
+    question: 'Does as-is mean I skip the inspection?',
+    answer:
+      'Buyers can still inspect. As-is usually means you are not committing to open-ended repairs after inspection. We negotiate credits or price when needed while protecting your timeline.',
+  },
+  {
+    question: 'When is a cash offer better in Craig Ranch?',
+    answer:
+      'Cash can help when you need a firm close date, the home needs work, or financing risk is high. We compare net proceeds after fees—not just headline price—before you accept.',
+  },
+  {
+    question: 'Should I still get a Craig Ranch valuation for an as-is sale?',
+    answer:
+      'Yes. An as-is price still starts from local comps adjusted for condition. Portal estimates often miss deferred maintenance and HOA factors that change the range.',
+  },
+];
+
+export const COMMUTE_FAQS: ReadonlyArray<FaqItem> = [
+  {
+    question: 'How long is the drive from Craig Ranch to Nellis AFB?',
+    answer:
+      'Drive time from Craig Ranch / North Las Vegas streets to Nellis AFB varies by gate and traffic. Off-peak trips near the North Las Vegas–Nellis corridor are often around 15 minutes from central area points; rush hour can add 25–50%. We test your report-time window on specific streets.',
+  },
+  {
+    question: 'What highways serve Craig Ranch for Strip or Downtown routes?',
+    answer:
+      'Craig Ranch buyers commonly use I-15, the 215 Beltway, and arterials such as Craig Road and Decatur Boulevard. Exact minutes depend on departure time—map your workplace during a live tour plan.',
+  },
+  {
+    question: 'Should commute time decide which Craig Ranch street I buy?',
+    answer:
+      'Commute is one objective filter alongside square footage, HOA dues, and payment. We shortlist streets by drive window to your workplace or gate, then compare comps so you do not trade time for an overpriced lot.',
+  },
+];
+
+export const HOUSING_TYPE_FAQS: ReadonlyArray<FaqItem> = [
+  {
+    question: 'Are there townhomes and single-family homes in Craig Ranch?',
+    answer:
+      'Craig Ranch and nearby 89031 inventory includes single-family homes and attached or townhome-style product depending on the collection. Confirm lot type, HOA rules, and parking on each MLS listing.',
+  },
+  {
+    question: 'How should I compare a Craig Ranch townhome to a single-family home?',
+    answer:
+      'Compare exterior maintenance responsibility, HOA dues, yard size, garage count, and resale comps in the same price band. We build a side-by-side so tradeoffs show up in monthly cost and exit value.',
+  },
+  {
+    question: 'Do HOA rules differ by housing type in Craig Ranch?',
+    answer:
+      'Often yes. Attached product may carry different architectural and rental rules than detached streets. Review the association docs before you offer—see the Craig Ranch HOA guide.',
+  },
+];

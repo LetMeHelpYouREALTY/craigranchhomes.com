@@ -1,6 +1,7 @@
 import HyperlocalLanding from '@/components/sections/hyperlocal-landing';
 import { SCHOOL_MOJAVE_FAQS } from '@/lib/hyperlocal-faqs';
 import { generateMetadata as genMetadata } from '@/lib/metadata';
+import { SITE_NAP } from '@/lib/site-nap';
 
 export const revalidate = 604800;
 
@@ -19,6 +20,7 @@ export default function HomesNearMojavePage() {
     <HyperlocalLanding
       path='/homes-near-mojave-high-school'
       schemaId='mojave-homes-schema'
+      serviceType='BuyerRepresentation'
       h1='Homes Near Mojave High School'
       intro='Buying near Mojave High School? Dr. Jan Duffy confirms high school assignment for Craig Ranch and nearby 89031 addresses, then builds a competitive offer plan.'
       directAnswer={{
@@ -35,10 +37,19 @@ export default function HomesNearMojavePage() {
         {
           heading: 'High school logistics without the hype',
           body: 'We stick to named campuses, drive times, and property facts—square footage, amenities, and comps—so your purchase decision stays Fair Housing–safe and data-led.',
+          bullets: [
+            'Verify Mojave High assignment on the MLS address',
+            'Compare $/sq ft within the same Craig Ranch pocket',
+            'Include HOA dues in the monthly payment model',
+          ],
+        },
+        {
+          heading: 'Tour with park and commute in the same loop',
+          body: 'Many buyers combine Mojave High logistics with Craig Ranch Regional Park access and work commute windows. We sequence showings so you compare real routines, not isolated listings.',
         },
         {
           heading: 'Next steps',
-          body: 'Browse homes, request a valuation if you are selling, or contact the office at 851 W Lone Mountain Rd suite 103, North Las Vegas, NV 89032.',
+          body: `Browse homes, request a valuation if you are selling, or contact the office at ${SITE_NAP.addressLine}.`,
         },
       ]}
       faqs={SCHOOL_MOJAVE_FAQS}

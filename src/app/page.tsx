@@ -15,6 +15,8 @@ import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { ArrowRight, Home as HomeIcon, MapPin, TrendingUp } from 'lucide-react';
 import NearbyAmenitiesSection from '@/components/sections/nearby-amenities-section';
+import RealtorServicesGrid from '@/components/sections/realtor-services-grid';
+import HyperlocalRelatedLinks from '@/components/sections/hyperlocal-related-links';
 import {
   generateMetadata as genMetadata,
   CRAIG_RANCH_FAQS,
@@ -188,7 +190,7 @@ export default function Home() {
             </h2>
             <p className='text-xl text-gray-200 mb-8 max-w-3xl mx-auto'>
               {MARKET_SNAPSHOT.asOfLabel}. These figures are not a live Craig
-              Ranch CMA. Call (702) 820-5408 for current comps.
+              Ranch CMA. Call {SITE_NAP.phoneDisplay} for current comps.
             </p>
             <div className='grid md:grid-cols-4 gap-6 mb-8'>
               <div className='bg-white/10 backdrop-blur-sm rounded-lg p-6 border border-white/20'>
@@ -236,7 +238,19 @@ export default function Home() {
 
         <NearbyAmenitiesSection title={`Life Near ${SITE_NAP.communityName}`} />
 
+        <RealtorServicesGrid
+          title='Craig Ranch REALTOR® services that portals do not offer'
+          subtitle='Buyer representation, listings, valuations, PCS timing, HOA review, and as-is strategy—focused on this community.'
+        />
+
         <DynamicHomeEvaluation />
+
+        <HyperlocalRelatedLinks
+          title='Hyperlocal Craig Ranch guides'
+          subtitle='Deep pages for ZIP 89031, schools, commute, park, and housing types.'
+          excludeHref='/'
+          limit={12}
+        />
         
         {/* Strategic Internal Links for Sitelinks Optimization */}
         <section className='py-12 bg-gray-50 border-t border-gray-200'>

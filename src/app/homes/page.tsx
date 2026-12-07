@@ -74,12 +74,11 @@ export default function HomesPage() {
             Homes for Sale in Craig Ranch
           </h1>
           <p id='aeo-direct-answer' className='text-xl text-gray-200 max-w-3xl'>
-            Discover homes for sale in the Craig Ranch community in North Las
-            Vegas. Work with Dr. Jan Duffy, REALTOR® with Berkshire Hathaway
-            HomeServices® Nevada, to find your perfect property. Prices range
-            from $370,000 to $1.8 million. The August 2026 snapshot counted
-            206 homes and an average value of $427,967. The grid below is
-            office inventory, not a Craig Ranch-only feed.
+            Search Craig Ranch and ZIP 89031 with Dr. Jan Duffy, REALTOR®. The
+            August 2026 snapshot showed values from about $370K–$1.8M (average
+            near $428K). The widget below is office inventory across the Las
+            Vegas Valley—not a Craig Ranch-only MLS feed—so filter for Craig
+            Ranch / 89031, then we pull street-level comps for your shortlist.
           </p>
         </div>
       </div>

@@ -670,6 +670,134 @@ export function generateHowToSchema({
 }
 
 /**
+ * Service schema for Craig Ranch realtor intents (buy, sell, valuation, etc.).
+ * Links the service to the sitewide RealEstateAgent entity.
+ */
+export function generateServiceSchema({
+  name,
+  description,
+  url,
+  serviceType,
+}: {
+  name: string;
+  description: string;
+  url: string;
+  serviceType: string;
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${url}#service`,
+    name,
+    description,
+    serviceType,
+    url,
+    provider: { '@id': `${siteUrl}#realestateagent` },
+    areaServed: [
+      {
+        '@type': 'Place',
+        name: 'Craig Ranch',
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'North Las Vegas',
+          addressRegion: 'NV',
+          postalCode: SITE_NAP.communityZip,
+          addressCountry: 'US',
+        },
+      },
+      {
+        '@type': 'City',
+        name: 'North Las Vegas',
+        addressRegion: 'NV',
+        addressCountry: 'US',
+      },
+    ],
+    offers: {
+      '@type': 'Offer',
+      url,
+      availability: 'https://schema.org/InStock',
+      priceCurrency: 'USD',
+      description: `Contact ${SITE_NAP.agentName} at ${SITE_NAP.phoneDisplay} for Craig Ranch ${serviceType.toLowerCase()} guidance.`,
+    },
+  };
+}
+
+/** OfferCatalog of core Craig Ranch realtor services for the agent hub page. */
+export function generateCraigRanchOfferCatalogSchema() {
+  const services = [
+    {
+      name: 'Craig Ranch Buyer Representation',
+      url: `${siteUrl}/buy-craig-ranch-homes`,
+      serviceType: 'BuyerRepresentation',
+    },
+    {
+      name: 'Craig Ranch Listing & Selling',
+      url: `${siteUrl}/sell-craig-ranch`,
+      serviceType: 'SellerRepresentation',
+    },
+    {
+      name: 'Craig Ranch Home Valuation',
+      url: `${siteUrl}/home-valuation-craig-ranch`,
+      serviceType: 'HomeValuation',
+    },
+    {
+      name: 'Craig Ranch Relocation & PCS',
+      url: `${siteUrl}/relocate-to-craig-ranch-north-las-vegas`,
+      serviceType: 'Relocation',
+    },
+    {
+      name: 'Craig Ranch New Construction Advisory',
+      url: `${siteUrl}/new-construction-craig-ranch`,
+      serviceType: 'NewConstruction',
+    },
+    {
+      name: 'Craig Ranch Investment Property Analysis',
+      url: `${siteUrl}/craig-ranch-investment-properties`,
+      serviceType: 'InvestmentAdvisory',
+    },
+    {
+      name: 'Craig Ranch HOA Due Diligence',
+      url: `${siteUrl}/craig-ranch-hoa`,
+      serviceType: 'HOAReview',
+    },
+    {
+      name: 'Craig Ranch As-Is / Cash Sale Strategy',
+      url: `${siteUrl}/craig-ranch-as-is-home-sale`,
+      serviceType: 'AsIsSale',
+    },
+  ] as const;
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'OfferCatalog',
+    '@id': `${siteUrl}/craig-ranch-realtor#offercatalog`,
+    name: 'Craig Ranch REALTOR® Services',
+    itemListElement: services.map((service, index) => ({
+      '@type': 'Offer',
+      position: index + 1,
+      itemOffered: {
+        '@type': 'Service',
+        name: service.name,
+        serviceType: service.serviceType,
+        url: service.url,
+        provider: { '@id': `${siteUrl}#realestateagent` },
+        areaServed: {
+          '@type': 'Place',
+          name: 'Craig Ranch',
+          address: {
+            '@type': 'PostalAddress',
+            addressLocality: 'North Las Vegas',
+            addressRegion: 'NV',
+            postalCode: SITE_NAP.communityZip,
+            addressCountry: 'US',
+          },
+        },
+      },
+    })),
+  };
+}
+
+/**
  * Generate Blog schema for blog/insights pages
  */
 export function generateBlogSchema({

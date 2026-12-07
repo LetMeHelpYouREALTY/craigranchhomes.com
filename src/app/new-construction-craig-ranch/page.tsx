@@ -11,7 +11,10 @@ import {
   generateWebPageSchema,
 } from '@/lib/metadata';
 import { SITE_NAP } from '@/lib/site-nap';
-import { CRAIG_RANCH_LONGFORM_PARAGRAPHS } from '@/lib/craig-ranch-longform';
+import PageContextSection from '@/components/sections/page-context-block';
+import HyperlocalRelatedLinks from '@/components/sections/hyperlocal-related-links';
+import RealtorServicesGrid from '@/components/sections/realtor-services-grid';
+import { NEW_CONSTRUCTION_CONTEXT } from '@/lib/craig-ranch-page-context';
 
 const baseUrl = (
   process.env.NEXT_PUBLIC_SITE_URL || 'https://www.craigranchhomes.com'
@@ -118,20 +121,9 @@ export default function NewConstructionCraigRanchPage() {
         </div>
       </section>
 
-      <section className='py-16 bg-white'>
-        <div className='max-w-4xl mx-auto px-4 sm:px-6 lg:px-8'>
-          <h2 className='text-3xl font-bold text-[#0A2540] mb-6'>
-            Craig Ranch real estate context (new construction lens)
-          </h2>
-          <div className='space-y-4'>
-            {CRAIG_RANCH_LONGFORM_PARAGRAPHS.map((p, idx) => (
-              <p key={idx} className='text-gray-700 leading-relaxed'>
-                {p}
-              </p>
-            ))}
-          </div>
-        </div>
-      </section>
+      <PageContextSection block={NEW_CONSTRUCTION_CONTEXT} />
+      <RealtorServicesGrid />
+      <HyperlocalRelatedLinks excludeHref='/new-construction-craig-ranch' />
 
       <section className='py-16 bg-[#F7F9FC]'>
         <div className='max-w-4xl mx-auto px-4 sm:px-6 lg:px-8'>

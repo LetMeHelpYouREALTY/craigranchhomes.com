@@ -19,6 +19,7 @@ export default function CraigRanchInvestmentPage() {
     <HyperlocalLanding
       path='/craig-ranch-investment-properties'
       schemaId='investment-craig-ranch-schema'
+      serviceType='InvestmentAdvisory'
       h1='Craig Ranch Investment Properties'
       intro='Investors buying in Craig Ranch need more than a list price—they need HOA rental rules, repair scope, and North Las Vegas rent comps. Dr. Jan Duffy builds that packet before you offer.'
       directAnswer={{
@@ -35,6 +36,19 @@ export default function CraigRanchInvestmentPage() {
         {
           heading: 'Underwriting Craig Ranch deals',
           body: 'We translate MLS data into investor language: price per square foot, rehab range, and likely rent. That keeps North Las Vegas acquisitions grounded in numbers, not hope.',
+          bullets: [
+            'Purchase price vs rent comps for the same bed count',
+            'HOA dues and rental restrictions from the association docs',
+            'CapEx: roof, HVAC, flooring, and turnover costs',
+          ],
+        },
+        {
+          heading: 'HOA rental rules before you bid',
+          body: 'Some Craig Ranch associations limit lease length, tenant count, or the share of homes that may be rented. We pull those rules before earnest money is at risk—see the HOA guide for the document checklist.',
+        },
+        {
+          heading: 'Exit strategy on day one',
+          body: 'Buy with a resale thesis. Same-type Craig Ranch comps (detached vs attached) matter more than city-wide averages when you plan a 3–7 year hold.',
         },
         {
           heading: 'Portfolio and 1031 timing',
@@ -43,7 +57,7 @@ export default function CraigRanchInvestmentPage() {
       ]}
       faqs={INVESTMENT_FAQS}
       primaryCta={{ href: '/homes', label: 'Browse Potential Properties' }}
-      secondaryCta={{ href: '/craig-ranch-market-report', label: 'Market Report' }}
+      secondaryCta={{ href: '/craig-ranch-hoa', label: 'HOA Due Diligence' }}
     />
   );
 }

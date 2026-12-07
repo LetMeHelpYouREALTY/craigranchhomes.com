@@ -16,6 +16,7 @@ import {
   generateBreadcrumbSchema,
   generateFAQPageSchema,
   generateHowToSchema,
+  generateServiceSchema,
   generateSpeakableSchema,
   generateWebPageSchema,
 } from '@/lib/metadata';
@@ -46,6 +47,7 @@ export type HyperlocalLandingProps = {
   primaryCta?: { href: string; label: string };
   secondaryCta?: { href: string; label: string };
   schemaId: string;
+  serviceType?: string;
   howTo?: {
     name: string;
     description: string;
@@ -66,6 +68,7 @@ export default function HyperlocalLanding({
     label: 'Get a Home Valuation',
   },
   schemaId,
+  serviceType = 'RealEstateService',
   howTo,
 }: HyperlocalLandingProps) {
   const pageUrl = `${SITE_URL}${path}`;
@@ -90,6 +93,12 @@ export default function HyperlocalLanding({
     ]),
     generateFAQPageSchema(faqs),
     generateSpeakableSchema({ url: pageUrl, name: h1 }),
+    generateServiceSchema({
+      name: h1,
+      description: intro,
+      url: pageUrl,
+      serviceType,
+    }),
     ...(howTo
       ? [
           generateHowToSchema({

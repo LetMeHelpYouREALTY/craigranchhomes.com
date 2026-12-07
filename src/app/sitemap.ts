@@ -81,6 +81,21 @@ const SITEMAP_ENTRIES: readonly SitemapEntry[] = [
     changeFrequency: 'weekly',
     priority: 0.75,
   },
+  {
+    path: '/craig-ranch-as-is-home-sale',
+    changeFrequency: 'weekly',
+    priority: 0.85,
+  },
+  {
+    path: '/craig-ranch-commute-guide',
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  },
+  {
+    path: '/craig-ranch-single-family-vs-townhome',
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  },
 
   // School / amenity landings
   {
@@ -114,35 +129,38 @@ const SITEMAP_ENTRIES: readonly SitemapEntry[] = [
  * moved the direct answer above the office listings.
  */
 const LAST_MODIFIED: Record<string, string> = {
-  '': '2026-10-17',
-  // AEO P0/P1 pass (breadcrumbs, HowTo, FH scrub, honest CollectionPage)
+  // Hyperlocal service expansion + NAP sync (2026-12-07)
+  '': '2026-12-07',
   '/homes': '2026-11-10',
-  '/buy-craig-ranch-homes': '2026-11-10',
-  '/sell-craig-ranch': '2026-11-10',
-  '/craig-ranch-realtor': '2026-11-10',
-  '/home-valuation-craig-ranch': '2026-11-10',
+  '/buy-craig-ranch-homes': '2026-12-07',
+  '/sell-craig-ranch': '2026-12-07',
+  '/craig-ranch-realtor': '2026-12-07',
+  '/home-valuation-craig-ranch': '2026-12-07',
   '/contact': '2026-11-10',
   '/neighborhood': '2026-11-10',
   '/neighborhoods': '2026-11-10',
-  '/craig-ranch-89031-real-estate': '2026-11-10',
+  '/craig-ranch-89031-real-estate': '2026-12-07',
   '/community': '2026-11-10',
   '/amenities': '2026-11-10',
   '/directions': '2026-11-10',
-  '/market-data': '2026-11-10',
+  '/market-data': '2026-12-07',
   '/market-insights': '2026-11-10',
-  '/craig-ranch-market-report': '2026-11-10',
+  '/craig-ranch-market-report': '2026-12-07',
   '/first-time-home-buyers-craig-ranch-89031': '2026-11-10',
-  '/luxury-homes-craig-ranch-north-las-vegas': '2026-11-10',
-  '/craig-ranch-investment-properties': '2026-11-10',
-  '/relocate-to-craig-ranch-north-las-vegas': '2026-11-10',
-  '/nellis-afb-relocation-craig-ranch': '2026-11-10',
-  '/new-construction-craig-ranch': '2026-11-10',
-  '/homes-near-eva-g-simmons-elementary': '2026-11-10',
-  '/homes-near-findlay-middle-school': '2026-11-10',
-  '/homes-near-mojave-high-school': '2026-11-10',
-  '/craig-ranch-schools': '2026-11-10',
-  '/craig-ranch-regional-park': '2026-11-10',
-  '/craig-ranch-hoa': '2026-11-10',
+  '/luxury-homes-craig-ranch-north-las-vegas': '2026-12-07',
+  '/craig-ranch-investment-properties': '2026-12-07',
+  '/relocate-to-craig-ranch-north-las-vegas': '2026-12-07',
+  '/nellis-afb-relocation-craig-ranch': '2026-12-07',
+  '/new-construction-craig-ranch': '2026-12-07',
+  '/craig-ranch-as-is-home-sale': '2026-12-07',
+  '/craig-ranch-commute-guide': '2026-12-07',
+  '/craig-ranch-single-family-vs-townhome': '2026-12-07',
+  '/homes-near-eva-g-simmons-elementary': '2026-12-07',
+  '/homes-near-findlay-middle-school': '2026-12-07',
+  '/homes-near-mojave-high-school': '2026-12-07',
+  '/craig-ranch-schools': '2026-12-07',
+  '/craig-ranch-regional-park': '2026-12-07',
+  '/craig-ranch-hoa': '2026-12-07',
 };
 
 function lastModifiedFor(path: string): Date {

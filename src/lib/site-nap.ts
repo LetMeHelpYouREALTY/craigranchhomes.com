@@ -93,6 +93,24 @@ export const HYPERLOCAL_SERVICE_LINKS: ReadonlyArray<HyperlocalLink> = [
       'Work with Dr. Jan Duffy for hyperlocal Craig Ranch guidance.',
   },
   {
+    href: '/craig-ranch-as-is-home-sale',
+    label: 'As-Is Craig Ranch Sale',
+    description:
+      'Speed-first listing plans when repairs or timelines drive the sale.',
+  },
+  {
+    href: '/craig-ranch-commute-guide',
+    label: 'Craig Ranch Commute Guide',
+    description:
+      'Drive-time context to Nellis AFB, the Strip corridor, and major arterials.',
+  },
+  {
+    href: '/craig-ranch-single-family-vs-townhome',
+    label: 'Single-Family vs Townhome',
+    description:
+      'Compare housing types, HOA patterns, and resale filters in Craig Ranch.',
+  },
+  {
     href: '/first-time-home-buyers-craig-ranch-89031',
     label: 'First-Time Buyers in 89031',
     description:
@@ -127,6 +145,28 @@ export const HYPERLOCAL_SERVICE_LINKS: ReadonlyArray<HyperlocalLink> = [
     label: '89031 Real Estate Guide',
     description:
       'ZIP-focused Craig Ranch market context for North Las Vegas 89031.',
+  },
+  {
+    href: '/craig-ranch-hoa',
+    label: 'Craig Ranch HOA Guide',
+    description:
+      'Fees, CC&Rs, and resale packages for Craig Ranch associations.',
+  },
+  {
+    href: '/craig-ranch-regional-park',
+    label: 'Craig Ranch Regional Park',
+    description:
+      '170-acre park context for tours, listings, and lifestyle filters.',
+  },
+  {
+    href: '/homes',
+    label: 'Craig Ranch Homes for Sale',
+    description: 'Browse current Craig Ranch and 89031 listings.',
+  },
+  {
+    href: '/contact',
+    label: 'Contact Dr. Jan Duffy',
+    description: 'Call, email, map, and Google Reviews for Suite 103.',
   },
   {
     href: '/homes-near-eva-g-simmons-elementary',

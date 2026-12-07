@@ -19,6 +19,7 @@ export default function LuxuryHomesCraigRanchPage() {
     <HyperlocalLanding
       path='/luxury-homes-craig-ranch-north-las-vegas'
       schemaId='luxury-craig-ranch-schema'
+      serviceType='LuxuryHomeSales'
       h1='Luxury Homes in Craig Ranch, North Las Vegas'
       intro='For upgraded finishes, larger Craig Ranch floor plans, and higher price bands, Dr. Jan Duffy pairs private showings with comps that protect your offer—or your list price.'
       directAnswer={{
@@ -33,12 +34,25 @@ export default function LuxuryHomesCraigRanchPage() {
       }}
       sections={[
         {
+          heading: 'How we define luxury inside Craig Ranch',
+          body: 'Luxury here is measurable: upper price bands, larger floor plans toward the top of the local size range (often 2,400+ sq ft), upgraded kitchens/baths, and lots that feel intentional. We set your search filters in dollars and features so marketing labels do not waste tour days.',
+          bullets: [
+            'Price band and $/sq ft vs recent high-end Craig Ranch sales',
+            'Finish quality: flooring, appliance package, outdoor living',
+            'Lot and garage configuration that supports the asking price',
+          ],
+        },
+        {
           heading: 'Pricing luxury in a hyperlocal market',
           body: 'High-end Craig Ranch homes need absorption data at the right price band. We watch days on market and list-to-sale ratios so sellers launch competitively and buyers avoid overpaying for upgrades that the comps do not support.',
         },
         {
           heading: 'Discreet showings and remote options',
-          body: 'Whether you live locally or are relocating to North Las Vegas, we coordinate private access, share feature sheets, and align closing with your calendar.',
+          body: 'Whether you live locally or are relocating to North Las Vegas, we coordinate private access, share feature sheets, and align closing with your calendar—including video walkthroughs before you fly in.',
+        },
+        {
+          heading: 'Park-adjacent value without guessing',
+          body: 'Proximity to the 170-acre Craig Ranch Regional Park can support demand, but we still price against sold comps—not brochure lifestyle claims. Trail access is a feature filter, not a substitute for condition.',
         },
       ]}
       faqs={LUXURY_FAQS}

@@ -19,6 +19,7 @@ export default function NellisAfbRelocationPage() {
     <HyperlocalLanding
       path='/nellis-afb-relocation-craig-ranch'
       schemaId='nellis-afb-schema'
+      serviceType='MilitaryRelocation'
       h1='Nellis AFB Relocation: Homes Near Craig Ranch'
       intro='Military buyers and sellers moving near Nellis AFB use Craig Ranch and ZIP 89031 for purchase options with highway access. Dr. Jan Duffy builds a PCS-aware timeline.'
       directAnswer={{
@@ -35,15 +36,28 @@ export default function NellisAfbRelocationPage() {
         {
           heading: 'PCS-aware Craig Ranch search',
           body: 'We prioritize listings that fit your bed count, commute, and closing window—not a generic Las Vegas search. When inventory is thin, alerts for Craig Ranch and 89031 keep you ready.',
+          bullets: [
+            'VA or conventional pre-approval matched to your orders',
+            'Street-level drive tests at report hour',
+            'Backup temporary lodging plan if dates slip',
+          ],
+        },
+        {
+          heading: 'BAH and payment planning without guessing rent rolls',
+          body: 'Bring your BAH worksheet and we translate it into a Craig Ranch payment target that includes HOA dues when applicable. We do not invent rent or BAH figures—you supply current numbers; we match homes to that budget.',
         },
         {
           heading: 'Selling before you report',
-          body: 'If you already own locally, we can list on a timeline that protects your equity while you transition. See the Craig Ranch selling guide for prep and pricing steps.',
+          body: 'If you already own locally, we can list on a timeline that protects your equity while you transition—including as-is options when repairs cannot finish before PCS. See the Craig Ranch selling and as-is guides.',
+        },
+        {
+          heading: 'Commute and park logistics',
+          body: 'Pair Nellis drive times with regional park access and grocery routes so the home fits weeknights, not just weekend tours. The commute guide covers corridor options in more detail.',
         },
       ]}
       faqs={NELLIS_FAQS}
       primaryCta={{ href: '/buy-craig-ranch-homes', label: 'Buyer Representation' }}
-      secondaryCta={{ href: '/sell-craig-ranch', label: 'Sell Before PCS' }}
+      secondaryCta={{ href: '/craig-ranch-commute-guide', label: 'Commute Guide' }}
       howTo={{
         name: 'How to buy near Craig Ranch during a Nellis AFB PCS',
         description:

@@ -19,6 +19,7 @@ export default function HomesNearSimmonsPage() {
     <HyperlocalLanding
       path='/homes-near-eva-g-simmons-elementary'
       schemaId='simmons-homes-schema'
+      serviceType='BuyerRepresentation'
       h1='Homes Near Eva G. Simmons Elementary'
       intro='Searching Craig Ranch homes near Eva G. Simmons Elementary? Dr. Jan Duffy verifies school assignment per MLS address and builds a tour plan around your commute.'
       directAnswer={{
@@ -35,6 +36,15 @@ export default function HomesNearSimmonsPage() {
         {
           heading: 'Buyer checklist near Simmons',
           body: 'We prepare a short list with bed/bath counts, estimated payment ranges, and notes on lot/parking so you can decide quickly when a matching Craig Ranch home lists.',
+          bullets: [
+            'Map distance and verified assignment—not assumed attendance',
+            'HOA dues and rental rules if you may lease later',
+            'Commute minutes to work or Nellis alongside morning drop-off logistics',
+          ],
+        },
+        {
+          heading: 'Fair Housing–safe school search',
+          body: 'We discuss named campuses, drive times, and official boundary sources. We do not rank schools or use protected-class proxies. Your criteria stay objective: address assignment, budget, and home features.',
         },
         {
           heading: 'Related school pages',

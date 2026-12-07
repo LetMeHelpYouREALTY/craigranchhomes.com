@@ -12,9 +12,14 @@ import {
   generateSpeakableSchema,
   generateBreadcrumbSchema,
   generateWebPageSchema,
+  generateCraigRanchOfferCatalogSchema,
+  generateServiceSchema,
 } from '@/lib/metadata';
 import { SITE_NAP } from '@/lib/site-nap';
-import { CRAIG_RANCH_LONGFORM_PARAGRAPHS } from '@/lib/craig-ranch-longform';
+import PageContextSection from '@/components/sections/page-context-block';
+import HyperlocalRelatedLinks from '@/components/sections/hyperlocal-related-links';
+import RealtorServicesGrid from '@/components/sections/realtor-services-grid';
+import { REALTOR_CONTEXT } from '@/lib/craig-ranch-page-context';
 
 const baseUrl = (
   process.env.NEXT_PUBLIC_SITE_URL || 'https://www.craigranchhomes.com'
@@ -130,20 +135,9 @@ export default function CraigRanchRealtorPage() {
         </div>
       </section>
 
-      <section className='py-16 bg-white'>
-        <div className='max-w-4xl mx-auto px-4 sm:px-6 lg:px-8'>
-          <h2 className='text-3xl font-bold text-[#0A2540] mb-6'>
-            Craig Ranch real estate context (hyperlocal overview)
-          </h2>
-          <div className='space-y-4'>
-            {CRAIG_RANCH_LONGFORM_PARAGRAPHS.map((p, idx) => (
-              <p key={idx} className='text-gray-700 leading-relaxed'>
-                {p}
-              </p>
-            ))}
-          </div>
-        </div>
-      </section>
+      <PageContextSection block={REALTOR_CONTEXT} />
+      <RealtorServicesGrid />
+      <HyperlocalRelatedLinks excludeHref='/craig-ranch-realtor' />
 
       <section className='py-16 bg-[#F7F9FC]'>
         <div className='max-w-4xl mx-auto px-4 sm:px-6 lg:px-8'>
@@ -371,6 +365,14 @@ export default function CraigRanchRealtorPage() {
               name: 'Craig Ranch REALTOR® Services',
             }),
             generateFAQPageSchema(faqs),
+            generateServiceSchema({
+              name: 'Craig Ranch REALTOR® Services',
+              description:
+                'Hyperlocal buyer, seller, valuation, relocation, and HOA guidance for Craig Ranch, North Las Vegas.',
+              url: `${baseUrl}/craig-ranch-realtor`,
+              serviceType: 'RealEstateAgentServices',
+            }),
+            generateCraigRanchOfferCatalogSchema(),
           ]),
         }}
       />
