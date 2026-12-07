@@ -216,6 +216,11 @@ export const MARKET_INSIGHTS_FAQS: ReadonlyArray<FaqItem> = [
 
 export const COMMUNITY_PAGE_FAQS: ReadonlyArray<FaqItem> = [
   {
+    question: 'Who built Craig Ranch—is it a Century Communities community?',
+    answer:
+      'Yes. Century Communities developed Craig Ranch in North Las Vegas with collections commonly including Mohave, Essence, Serenity, Olympic, and Monarch. Floor plans often range from about 1,519–2,638 sq ft—confirm the MLS listing for the exact plan and HOA.',
+  },
+  {
     question: 'What should buyers know about living in Craig Ranch?',
     answer:
       'Craig Ranch is a master-planned community in North Las Vegas with the 170-acre Craig Ranch Regional Park, about 5 miles of trails, and homes commonly from 1,519–2,638 sq ft. Confirm HOA rules and school assignment for each listing.',

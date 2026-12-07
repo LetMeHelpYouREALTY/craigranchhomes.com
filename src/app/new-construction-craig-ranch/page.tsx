@@ -23,11 +23,12 @@ const baseUrl = (
 export const revalidate = 604800; // weekly
 
 export const metadata = genMetadata({
-  title: 'New Construction in Craig Ranch | Options, Strategy, and Next Steps',
+  title:
+    'Century Communities Craig Ranch New Construction | Resale Comparison',
   description:
-    'New construction homes in Craig Ranch: Compare Century Communities floor plans (1,519-2,638 sq ft), builder contracts, and new build vs resale options. Expert guidance on protecting your investment. Call (702) 820-5408.',
+    'Compare Century Communities Craig Ranch new construction and nearby new builds to Craig Ranch resale: floor plans ~1,519–2,638 sq ft, incentives, contracts, and comps with Dr. Jan Duffy. Call (702) 820-5408.',
   keywords:
-    'new construction Craig Ranch, Craig Ranch new homes, Craig Ranch builder options, Craig Ranch vs resale, Dr. Jan Duffy REALTOR',
+    'century communities craig ranch, new construction Craig Ranch, Craig Ranch new homes, Century Communities North Las Vegas, Craig Ranch vs resale, Dr. Jan Duffy REALTOR',
   path: '/new-construction-craig-ranch',
 });
 
@@ -35,6 +36,11 @@ export default function NewConstructionCraigRanchPage() {
   const nap = SITE_NAP;
 
   const faqs = [
+    {
+      question: 'Did Century Communities build Craig Ranch?',
+      answer:
+        'Yes. Century Communities developed Craig Ranch in North Las Vegas. Buyers still compare original Century Communities Craig Ranch homes (and nearby new builds) to current resale inventory by square footage, lot premiums, HOA dues, and incentives—not builder marketing alone.',
+    },
     {
       question: 'Is new construction a good alternative to resale in Craig Ranch?',
       answer:
@@ -72,12 +78,13 @@ export default function NewConstructionCraigRanchPage() {
             className='mb-4'
           />
           <h1 className='text-4xl md:text-5xl font-bold mb-4'>
-            New Construction Near Craig Ranch
+            Century Communities Craig Ranch &amp; Nearby New Construction
           </h1>
           <p id='aeo-direct-answer' className='text-xl text-gray-200 max-w-3xl'>
-            Buyers shopping <strong>Craig Ranch</strong> often compare resale homes
-            to nearby new construction. This guide explains how to evaluate that
-            decision, what to watch for in builder contracts, and how to protect
+            Buyers shopping <strong>Century Communities Craig Ranch</strong>{' '}
+            often compare resale homes to new construction. This guide explains
+            how to evaluate that decision, what to watch for in builder
+            contracts, and how to protect
             your timeline and budget.
           </p>
         </div>
