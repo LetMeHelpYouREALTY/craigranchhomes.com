@@ -72,9 +72,9 @@ export const revalidate = 3600; // 1 hour
 export const metadata = genMetadata({
   title: 'Craig Ranch Homes | Dr. Jan Duffy REALTOR®',
   description:
-    'Find homes in Craig Ranch, North Las Vegas. Browse listings, explore the neighborhood, and review park, trail, and floor-plan details with Dr. Jan Duffy.',
+    'Craig Ranch homes and houses for sale in North Las Vegas ZIP 89031. Browse listings, Century Communities floor plans, park/trail details, and HOA guidance with Dr. Jan Duffy. Call (702) 820-5408.',
   keywords:
-    'Craig Ranch, Las Vegas real estate, luxury homes, Las Vegas homes for sale, North Las Vegas, Nevada real estate, Craig Ranch community, luxury properties, real estate agent Las Vegas, Dr. Jan Duffy, Berkshire Hathaway',
+    'craig ranch houses, craig homes, Craig Ranch homes for sale, Las Vegas real estate, North Las Vegas, Craig Ranch community, Dr. Jan Duffy, Berkshire Hathaway',
   path: '/',
 });
 
