@@ -9,10 +9,10 @@ import {
 const siteUrl = SITE_URL;
 
 const businessAddress = {
-  streetAddress: '851 W Lone Mountain Rd, Suite 103',
-  addressLocality: 'North Las Vegas',
-  addressRegion: 'NV',
-  postalCode: '89032',
+  streetAddress: SITE_NAP.streetAddress,
+  addressLocality: SITE_NAP.city,
+  addressRegion: SITE_NAP.region,
+  postalCode: SITE_NAP.postalCode,
   addressCountry: 'US',
 } as const;
 
@@ -21,9 +21,9 @@ const businessGeo = {
   longitude: SITE_NAP.longitude,
 } as const;
 
-const businessName = 'Craig Ranch Homes';
-const businessPhone = '+1-702-820-5408';
-const businessEmail = 'DrDuffy@CraigRanchHomes.com';
+const businessName = SITE_NAP.name;
+const businessPhone = SITE_NAP.phoneE164;
+const businessEmail = SITE_NAP.email;
 
 export const CRAIG_RANCH_FAQS = [
   {
@@ -176,8 +176,12 @@ export function generateLocalBusinessSchema() {
       '@type': 'GeoCoordinates',
       ...businessGeo,
     },
-    hasMap:
-      'https://www.google.com/maps/search/?api=1&query=851+W+Lone+Mountain+Rd+Suite+103+North+Las+Vegas+NV+89032',
+    hasMap: SITE_NAP.mapsHref,
+    identifier: {
+      '@type': 'PropertyValue',
+      name: 'Google Business Profile ID',
+      value: SITE_NAP.gbpProfileId,
+    },
     areaServed: [
       { '@type': 'City', name: 'North Las Vegas', addressRegion: 'NV' },
       { '@type': 'City', name: 'Las Vegas', addressRegion: 'NV' },
@@ -329,6 +333,7 @@ export function generateOrganizationSchema() {
     ],
     sameAs: [
       SITE_NAP.facebookUrl,
+      SITE_NAP.reviewsHref,
       'https://www.instagram.com/drjanduffy',
       'https://www.youtube.com/@DrDuffy',
       'https://twitter.com/drjanduffy',
@@ -450,6 +455,7 @@ export function generateRealEstateAgentSchema() {
     },
     sameAs: [
       SITE_NAP.facebookUrl,
+      SITE_NAP.reviewsHref,
       'https://www.instagram.com/drjanduffy',
       'https://www.youtube.com/@DrDuffy',
       'https://twitter.com/drjanduffy',

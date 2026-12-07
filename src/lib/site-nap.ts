@@ -1,6 +1,11 @@
 /**
  * Canonical NAP + CTA helpers for Craig Ranch hyperlocal pages.
  * Must match Google Business Profile exactly.
+ *
+ * Source: GBP Businesses export 2026-12-07
+ * Store code: Craig Ranch Homes
+ * Profile ID (/n/): 929765871276774004
+ * Status: Verified
  */
 
 export const SITE_URL = (
@@ -13,8 +18,9 @@ export const SITE_NAP = {
   phoneHref: 'tel:7028205408',
   phoneE164: '+1-702-820-5408',
   email: 'DrDuffy@CraigRanchHomes.com',
-  addressLine: '851 W Lone Mountain Rd, Suite 103, North Las Vegas, NV 89032',
-  streetAddress: '851 W Lone Mountain Rd, Suite 103',
+  /** Visible NAP line — match GBP Businesses list spelling exactly. */
+  addressLine: '851 W Lone Mountain Rd suite 103, North Las Vegas, NV 89032',
+  streetAddress: '851 W Lone Mountain Rd suite 103',
   city: 'North Las Vegas',
   region: 'NV',
   postalCode: '89032',
@@ -25,10 +31,17 @@ export const SITE_NAP = {
   facebookUrl: 'https://www.facebook.com/CraigRanchHomes',
   hoursLine: 'Open daily 8:00 AM–8:00 PM',
   mapsHref:
-    'https://www.google.com/maps/search/?api=1&query=851+W+Lone+Mountain+Rd+Suite+103+North+Las+Vegas+NV+89032',
+    'https://www.google.com/maps/search/?api=1&query=851+W+Lone+Mountain+Rd+suite+103+North+Las+Vegas+NV+89032',
   directionsPath: '/directions',
   findAddressPath: '/find-address#address-lookup',
   reviewsHref: 'https://share.google/b7iar6aMhBb9ayPkF',
+  /** GBP Business Manager identifiers from the verified profile URL. */
+  gbpStoreCode: 'Craig Ranch Homes',
+  gbpProfileId: '929765871276774004',
+  gbpFid: '11251379621036720',
+  gbpStatus: 'Verified',
+  gbpProfileHref:
+    'https://business.google.com/n/929765871276774004/profile?fid=11251379621036720',
   agentName: 'Dr. Jan Duffy',
   brokerage: 'Berkshire Hathaway HomeServices Nevada',
   license: 'S.0197614.LLC',

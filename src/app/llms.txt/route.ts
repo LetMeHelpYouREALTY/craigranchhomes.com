@@ -11,7 +11,7 @@ export async function GET() {
 
 ## Direct answers
 - Who helps buyers and sellers on this site? Dr. Jan Duffy, REALTOR®, Nevada license S.0197614.LLC, with Berkshire Hathaway HomeServices Nevada Properties.
-- Where is the office? 851 W Lone Mountain Rd, Suite 103, North Las Vegas, NV 89032.
+- Where is the office? 851 W Lone Mountain Rd suite 103, North Las Vegas, NV 89032.
 - When is the office open? Daily, 8:00 AM–8:00 PM.
 - What is the phone number? (702) 820-5408.
 - What ZIP code is Craig Ranch? 89031. The office postal code is 89032.
@@ -23,7 +23,7 @@ Dr. Jan Duffy is a Nevada-licensed real estate professional (S.0197614.LLC) with
 - **Brokerage:** Berkshire Hathaway HomeServices Nevada Properties
 - **License:** Nevada S.0197614.LLC
 - **Phone:** 702-820-5408
-- **Office:** 851 W Lone Mountain Rd, Suite 103, North Las Vegas, NV 89032
+- **Office:** 851 W Lone Mountain Rd suite 103, North Las Vegas, NV 89032
 - **Hours:** Open daily 8:00 AM–8:00 PM
 - **Community ZIP:** 89031 (Craig Ranch)
 - **Website:** ${baseUrl}
