@@ -69,9 +69,9 @@ export const revalidate = 604800; // 1 week
 export const metadata = genMetadata({
   title: 'Craig Ranch Homes & Real Estate | North Las Vegas Community Guide',
   description:
-    'Craig Ranch in North Las Vegas features 13 floor plans by Century Communities (1,519-2,638 sq ft, up to 5 bedrooms), a 170-acre regional park, and about 5 miles of trails. August 2026 snapshot average value: $428K. Call (702) 820-5408.',
+    'Craig Ranch houses and homes in North Las Vegas: 13 Century Communities floor plans (1,519–2,638 sq ft), a 170-acre regional park, and about 5 miles of trails. August 2026 snapshot avg value: $428K. Call (702) 820-5408.',
   keywords:
-    'Craig Ranch, North Las Vegas homes, Century Communities, Craig Ranch Regional Park, 89031 zip code, North Las Vegas real estate, gated community, Craig Ranch schools, Craig Ranch amenities',
+    'craig ranch houses, craig ranch homes, North Las Vegas homes, Century Communities, Craig Ranch Regional Park, 89031 zip code, Craig Ranch schools, Craig Ranch amenities',
   path: '/neighborhood',
 });
 

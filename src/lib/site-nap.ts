@@ -148,7 +148,7 @@ export const HYPERLOCAL_SERVICE_LINKS: ReadonlyArray<HyperlocalLink> = [
   },
   {
     href: '/craig-ranch-hoa',
-    label: 'Craig Ranch HOA Guide',
+    label: 'Craig Ranch Community Association & HOA',
     description:
       'Fees, CC&Rs, and resale packages for Craig Ranch associations.',
   },
