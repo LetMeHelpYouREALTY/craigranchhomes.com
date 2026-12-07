@@ -14,7 +14,11 @@ import {
   generateWebPageSchema,
   generateHowToSchema,
 } from '@/lib/metadata';
-import { CRAIG_RANCH_LONGFORM_PARAGRAPHS } from '@/lib/craig-ranch-longform';
+import { SITE_NAP } from '@/lib/site-nap';
+import PageContextSection from '@/components/sections/page-context-block';
+import HyperlocalRelatedLinks from '@/components/sections/hyperlocal-related-links';
+import RealtorServicesGrid from '@/components/sections/realtor-services-grid';
+import { VALUATION_CONTEXT } from '@/lib/craig-ranch-page-context';
 
 const baseUrl = (
   process.env.NEXT_PUBLIC_SITE_URL || 'https://www.craigranchhomes.com'
@@ -32,17 +36,7 @@ export const metadata = genMetadata({
 });
 
 export default function CraigRanchHomeValuationPage() {
-  const nap = {
-    name: 'Craig Ranch Homes',
-    phoneDisplay: '(702) 820-5408',
-    phoneHref: 'tel:7028205408',
-    addressLine: '851 W Lone Mountain Rd, Suite 103, North Las Vegas, NV 89032',
-    hoursLine: 'Open daily 8:00 AM–8:00 PM',
-    mapsHref:
-      'https://www.google.com/maps/search/?api=1&query=851+W+Lone+Mountain+Rd+Suite+103+North+Las+Vegas+NV+89032',
-    reviewsHref:
-      'https://share.google/b7iar6aMhBb9ayPkF',
-  } as const;
+  const nap = SITE_NAP;
 
   const faqs = [
     {
@@ -190,20 +184,9 @@ export default function CraigRanchHomeValuationPage() {
         </div>
       </section>
 
-      <section className='py-16 bg-white'>
-        <div className='max-w-4xl mx-auto px-4 sm:px-6 lg:px-8'>
-          <h2 className='text-3xl font-bold text-[#0A2540] mb-6'>
-            Craig Ranch real estate context (valuation lens)
-          </h2>
-          <div className='space-y-4'>
-            {CRAIG_RANCH_LONGFORM_PARAGRAPHS.map((p, idx) => (
-              <p key={idx} className='text-gray-700 leading-relaxed'>
-                {p}
-              </p>
-            ))}
-          </div>
-        </div>
-      </section>
+      <PageContextSection block={VALUATION_CONTEXT} />
+      <RealtorServicesGrid />
+      <HyperlocalRelatedLinks excludeHref='/home-valuation-craig-ranch' />
 
       <section className='py-16 bg-[#F7F9FC]'>
         <div className='max-w-4xl mx-auto px-4 sm:px-6 lg:px-8'>

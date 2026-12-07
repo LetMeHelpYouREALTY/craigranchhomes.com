@@ -72,7 +72,7 @@ export default function MarketDataPage() {
       period: 'Price Range',
       priceChange: '$370K - $1.8M',
       salesVolume: 'Avg: $242/sqft',
-      inventory: '21,469 Total Homes',
+      inventory: '206 Homes For Sale*',
       avgDaysOnMarket: 46,
       trend: 'up' as const,
     },
@@ -237,8 +237,9 @@ export default function MarketDataPage() {
               <p>
                 That snapshot counted 206 homes for sale, with a median
                 list price of $425,000 and 2.90 months of supply. Homes ranged from $370,000 to
-                $1.8 million, offering options for various budgets. The area has
-                21,469 total homes, with most built in the early 2000s.
+                $1.8 million across roughly 1,519–2,638+ sq ft floor plans common
+                to Craig Ranch collections. Treat these as a dated snapshot—not a
+                live CMA—and confirm with current comps before you price or offer.
               </p>
               <p>
                 Craig Ranch&apos;s appeal extends beyond its strategic location

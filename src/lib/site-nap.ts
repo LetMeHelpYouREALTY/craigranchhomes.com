@@ -1,6 +1,11 @@
 /**
  * Canonical NAP + CTA helpers for Craig Ranch hyperlocal pages.
  * Must match Google Business Profile exactly.
+ *
+ * Source: GBP Businesses export 2026-12-07
+ * Store code: Craig Ranch Homes
+ * Profile ID (/n/): 929765871276774004
+ * Status: Verified
  */
 
 export const SITE_URL = (
@@ -13,8 +18,9 @@ export const SITE_NAP = {
   phoneHref: 'tel:7028205408',
   phoneE164: '+1-702-820-5408',
   email: 'DrDuffy@CraigRanchHomes.com',
-  addressLine: '851 W Lone Mountain Rd, Suite 103, North Las Vegas, NV 89032',
-  streetAddress: '851 W Lone Mountain Rd, Suite 103',
+  /** Visible NAP line — match GBP Businesses list spelling exactly. */
+  addressLine: '851 W Lone Mountain Rd suite 103, North Las Vegas, NV 89032',
+  streetAddress: '851 W Lone Mountain Rd suite 103',
   city: 'North Las Vegas',
   region: 'NV',
   postalCode: '89032',
@@ -25,10 +31,17 @@ export const SITE_NAP = {
   facebookUrl: 'https://www.facebook.com/CraigRanchHomes',
   hoursLine: 'Open daily 8:00 AM–8:00 PM',
   mapsHref:
-    'https://www.google.com/maps/search/?api=1&query=851+W+Lone+Mountain+Rd+Suite+103+North+Las+Vegas+NV+89032',
+    'https://www.google.com/maps/search/?api=1&query=851+W+Lone+Mountain+Rd+suite+103+North+Las+Vegas+NV+89032',
   directionsPath: '/directions',
   findAddressPath: '/find-address#address-lookup',
   reviewsHref: 'https://share.google/b7iar6aMhBb9ayPkF',
+  /** GBP Business Manager identifiers from the verified profile URL. */
+  gbpStoreCode: 'Craig Ranch Homes',
+  gbpProfileId: '929765871276774004',
+  gbpFid: '11251379621036720',
+  gbpStatus: 'Verified',
+  gbpProfileHref:
+    'https://business.google.com/n/929765871276774004/profile?fid=11251379621036720',
   agentName: 'Dr. Jan Duffy',
   brokerage: 'Berkshire Hathaway HomeServices Nevada',
   license: 'S.0197614.LLC',
@@ -80,6 +93,24 @@ export const HYPERLOCAL_SERVICE_LINKS: ReadonlyArray<HyperlocalLink> = [
       'Work with Dr. Jan Duffy for hyperlocal Craig Ranch guidance.',
   },
   {
+    href: '/craig-ranch-as-is-home-sale',
+    label: 'As-Is Craig Ranch Sale',
+    description:
+      'Speed-first listing plans when repairs or timelines drive the sale.',
+  },
+  {
+    href: '/craig-ranch-commute-guide',
+    label: 'Craig Ranch Commute Guide',
+    description:
+      'Drive-time context to Nellis AFB, the Strip corridor, and major arterials.',
+  },
+  {
+    href: '/craig-ranch-single-family-vs-townhome',
+    label: 'Single-Family vs Townhome',
+    description:
+      'Compare housing types, HOA patterns, and resale filters in Craig Ranch.',
+  },
+  {
     href: '/first-time-home-buyers-craig-ranch-89031',
     label: 'First-Time Buyers in 89031',
     description:
@@ -114,6 +145,28 @@ export const HYPERLOCAL_SERVICE_LINKS: ReadonlyArray<HyperlocalLink> = [
     label: '89031 Real Estate Guide',
     description:
       'ZIP-focused Craig Ranch market context for North Las Vegas 89031.',
+  },
+  {
+    href: '/craig-ranch-hoa',
+    label: 'Craig Ranch HOA Guide',
+    description:
+      'Fees, CC&Rs, and resale packages for Craig Ranch associations.',
+  },
+  {
+    href: '/craig-ranch-regional-park',
+    label: 'Craig Ranch Regional Park',
+    description:
+      '170-acre park context for tours, listings, and lifestyle filters.',
+  },
+  {
+    href: '/homes',
+    label: 'Craig Ranch Homes for Sale',
+    description: 'Browse current Craig Ranch and 89031 listings.',
+  },
+  {
+    href: '/contact',
+    label: 'Contact Dr. Jan Duffy',
+    description: 'Call, email, map, and Google Reviews for Suite 103.',
   },
   {
     href: '/homes-near-eva-g-simmons-elementary',

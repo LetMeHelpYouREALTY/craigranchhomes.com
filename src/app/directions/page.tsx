@@ -21,9 +21,9 @@ export const revalidate = 604800;
 export const metadata: Metadata = genMetadata({
   title: 'Directions to the Craig Ranch Homes Office | Dr. Jan Duffy',
   description:
-    'Plan a visit to Dr. Jan Duffy at 851 W Lone Mountain Rd, Suite 103, North Las Vegas. The map shows driving, transit, walking, and bicycling routes. Open daily 8:00 AM–8:00 PM. Call (702) 820-5408.',
+    'Plan a visit to Dr. Jan Duffy at 851 W Lone Mountain Rd suite 103, North Las Vegas. The map shows driving, transit, walking, and bicycling routes. Open daily 8:00 AM–8:00 PM. Call (702) 820-5408.',
   keywords:
-    'directions Craig Ranch Homes, 851 W Lone Mountain Rd Suite 103, North Las Vegas realtor office, Dr. Jan Duffy directions',
+    'directions Craig Ranch Homes, 851 W Lone Mountain Rd suite 103, North Las Vegas realtor office, Dr. Jan Duffy directions',
   path: '/directions',
 });
 
@@ -35,7 +35,7 @@ const DIRECTIONS_FAQS = [
   {
     question: 'How do I get driving directions to Suite 103?',
     answer:
-      'Enter your starting address in the planner on this page, choose Driving, and open the Google Maps link for turn-by-turn navigation to 851 W Lone Mountain Rd, Suite 103.',
+      'Enter your starting address in the planner on this page, choose Driving, and open the Google Maps link for turn-by-turn navigation to 851 W Lone Mountain Rd suite 103.',
   },
   {
     question: 'Is the office open on weekends?',
@@ -84,7 +84,7 @@ export default async function DirectionsPage({
           answer={`${SITE_NAP.addressLine}. ${SITE_NAP.hoursLine}. Enter a starting address below, then choose driving, transit, walking, or bicycling—the map shows the current estimated time to Suite 103.`}
           bullets={[
             `Office phone: ${SITE_NAP.phoneDisplay}`,
-            'Suite 103 at 851 W Lone Mountain Rd, North Las Vegas, NV 89032',
+            SITE_NAP.addressLine,
             'Open Google Maps from the planner for turn-by-turn navigation',
           ]}
         />

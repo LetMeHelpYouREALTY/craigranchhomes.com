@@ -1,6 +1,7 @@
 import HyperlocalLanding from '@/components/sections/hyperlocal-landing';
 import { RELOCATE_FAQS } from '@/lib/hyperlocal-faqs';
 import { generateMetadata as genMetadata } from '@/lib/metadata';
+import { SITE_NAP } from '@/lib/site-nap';
 
 export const revalidate = 604800;
 
@@ -19,12 +20,13 @@ export default function RelocateCraigRanchPage() {
     <HyperlocalLanding
       path='/relocate-to-craig-ranch-north-las-vegas'
       schemaId='relocate-craig-ranch-schema'
+      serviceType='Relocation'
       h1='Relocate to Craig Ranch, North Las Vegas'
       intro='Moving from out of state? Dr. Jan Duffy runs video tours, verifies school assignments by address, and structures Craig Ranch offers that work with remote closings.'
       directAnswer={{
         question: 'How do I relocate and buy a home in Craig Ranch?',
         answer:
-          'Share your budget and arrival date, tour Craig Ranch homes via video or a focused in-person trip, then write an offer with electronic disclosures. Dr. Jan Duffy coordinates inspections and closing from 851 W Lone Mountain Rd, Suite 103, North Las Vegas. Call (702) 820-5408.',
+          `Share your budget and arrival date, tour Craig Ranch homes via video or a focused in-person trip, then write an offer with electronic disclosures. Dr. Jan Duffy coordinates inspections and closing from ${SITE_NAP.addressLine}. Call ${SITE_NAP.phoneDisplay}.`,
         bullets: [
           'Plan commute windows to work sites and Harry Reid International Airport',
           'Confirm HOA and school assignment for each MLS number',
@@ -35,17 +37,30 @@ export default function RelocateCraigRanchPage() {
         {
           heading: 'What relocating buyers like about Craig Ranch',
           body: 'The community offers master-planned streets, access to the 170-acre Craig Ranch Regional Park, and about 5 miles of trails. Homes commonly span roughly 1,519–2,638 sq ft—useful when you are matching furniture and room needs before you arrive.',
+          bullets: [
+            'Park and trail access as a lifestyle filter—not a marketing claim alone',
+            'Highway reach via I-15 and the 215 for job centers',
+            'Named campuses verified per address (Simmons, Findlay, Mojave)',
+          ],
         },
         {
           heading: 'Remote-friendly process',
           body: 'We keep document packets organized, schedule inspectors you can trust, and sync with your lender so distance does not slow a competitive Craig Ranch offer.',
         },
+        {
+          heading: 'Commute and airport logistics',
+          body: 'Use the commute guide for Nellis AFB and Strip-corridor drive windows. For fly-in tours, we cluster showings near the regional park and your workplace pin so one trip covers the shortlist.',
+        },
+        {
+          heading: 'Selling your current home while you buy',
+          body: 'If you need to sell first, we coordinate Craig Ranch offer timing with your departure market—or explore as-is options when repairs cannot finish before you move.',
+        },
       ]}
       faqs={RELOCATE_FAQS}
       primaryCta={{ href: '/buy-craig-ranch-homes', label: 'Start a Buyer Search' }}
       secondaryCta={{
-        href: '/nellis-afb-relocation-craig-ranch',
-        label: 'Nellis AFB Relocation',
+        href: '/craig-ranch-commute-guide',
+        label: 'Commute Guide',
       }}
       howTo={{
         name: 'How to relocate and buy in Craig Ranch',

@@ -18,8 +18,28 @@ const SERVICES = [
   },
   {
     title: 'Relocation & PCS',
-    body: 'Remote tours for out-of-area and Nellis AFB moves into North Las Vegas.',
+    body: 'Remote tours for out-of-area moves and Nellis AFB timelines into North Las Vegas.',
     href: '/relocate-to-craig-ranch-north-las-vegas',
+  },
+  {
+    title: 'New construction',
+    body: 'Compare builder inventory and lot premiums with Craig Ranch resale comps.',
+    href: '/new-construction-craig-ranch',
+  },
+  {
+    title: 'Investor underwriting',
+    body: 'HOA rental rules, rent comps, and exit strategy for 89031 acquisitions.',
+    href: '/craig-ranch-investment-properties',
+  },
+  {
+    title: 'HOA due diligence',
+    body: 'CC&Rs, fees, and resale packages reviewed before you offer or list.',
+    href: '/craig-ranch-hoa',
+  },
+  {
+    title: 'As-is / cash sale help',
+    body: 'Timeline-first listing plans for Craig Ranch sellers who want speed or repairs deferred.',
+    href: '/craig-ranch-as-is-home-sale',
   },
 ] as const;
 
@@ -30,7 +50,7 @@ type RealtorServicesGridProps = {
 
 export default function RealtorServicesGrid({
   title = 'Craig Ranch REALTOR® services',
-  subtitle = 'Hyperlocal help for buyers and sellers in Craig Ranch, North Las Vegas.',
+  subtitle = 'Hyperlocal help for buyers and sellers in Craig Ranch, North Las Vegas—not a valley-wide brochure.',
 }: RealtorServicesGridProps) {
   return (
     <section className='py-14 bg-white'>
@@ -49,7 +69,9 @@ export default function RealtorServicesGrid({
               <h3 className='text-lg font-semibold text-[#0A2540] mb-2 group-hover:text-[#3A8DDE]'>
                 {service.title}
               </h3>
-              <p className='text-gray-600 text-sm leading-relaxed'>{service.body}</p>
+              <p className='text-gray-600 text-sm leading-relaxed'>
+                {service.body}
+              </p>
             </Link>
           ))}
         </div>

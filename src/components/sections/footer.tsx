@@ -298,6 +298,54 @@ export default function Footer() {
           </div>
         </div>
 
+        {/* Sister communities — reciprocal www links for network discovery */}
+        <nav
+          aria-label='Related communities by Dr. Jan Duffy'
+          className='border-t border-gray-700 mt-8 pt-8'
+        >
+          <h4 className='text-lg font-semibold mb-4 text-white text-center md:text-left'>
+            Related Las Vegas Valley communities
+          </h4>
+          <ul className='flex flex-wrap justify-center md:justify-start gap-x-5 gap-y-2 text-sm'>
+            <li>
+              <a
+                href='https://www.delwebbnorthranchhomes.com'
+                className='text-gray-300 hover:text-white hover:underline'
+                rel='noopener noreferrer'
+              >
+                Del Webb North Ranch
+              </a>
+            </li>
+            <li>
+              <a
+                href='https://www.silverstoneranchhomes.com'
+                className='text-gray-300 hover:text-white hover:underline'
+                rel='noopener noreferrer'
+              >
+                Silverstone Ranch Homes
+              </a>
+            </li>
+            <li>
+              <a
+                href='https://www.heyberkshirehomes.com'
+                className='text-gray-300 hover:text-white hover:underline'
+                rel='noopener noreferrer'
+              >
+                Hey Berkshire Homes
+              </a>
+            </li>
+            <li>
+              <a
+                href='https://www.searchforhomesvegas.com'
+                className='text-gray-300 hover:text-white hover:underline'
+                rel='noopener noreferrer'
+              >
+                Search for Homes Vegas
+              </a>
+            </li>
+          </ul>
+        </nav>
+
         {/* Footer Bottom */}
         <div className='border-t border-gray-700 mt-8 pt-8 text-center text-gray-100 space-y-2 text-sm'>
           <p>

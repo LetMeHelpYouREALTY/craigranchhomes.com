@@ -12,7 +12,7 @@ License: Nevada S.0197614.LLC
 Site: https://www.craigranchhomes.com
 Contact: DrDuffy@CraigRanchHomes.com
 Phone: (702) 820-5408
-Location: 851 W Lone Mountain Rd, Suite 103, North Las Vegas, NV 89032
+Location: 851 W Lone Mountain Rd suite 103, North Las Vegas, NV 89032
 
 /* SITE */
 Brand: Craig Ranch Homes

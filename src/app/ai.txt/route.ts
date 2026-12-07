@@ -21,7 +21,7 @@ Brand: Craig Ranch Homes
 Agent: Dr. Jan Duffy
 License: Nevada S.0197614.LLC
 Phone: +1-702-820-5408
-Office: 851 W Lone Mountain Rd, Suite 103, North Las Vegas, NV 89032
+Office: 851 W Lone Mountain Rd suite 103, North Las Vegas, NV 89032
 Sitemap: ${baseUrl}/sitemap.xml
 Canonical-Host: www.craigranchhomes.com
 Citation-Bots: GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User, Amazonbot, DuckAssistBot, Google-Extended

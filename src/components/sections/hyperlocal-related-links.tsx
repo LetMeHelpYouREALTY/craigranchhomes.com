@@ -12,15 +12,20 @@ type HyperlocalRelatedLinksProps = {
   limit?: number;
 };
 
+function pathBase(href: string): string {
+  return href.split('#')[0] || href;
+}
+
 export default function HyperlocalRelatedLinks({
   title = 'More Craig Ranch realtor guides',
-  subtitle = 'Hyperlocal pages for buyers, sellers, schools, and ZIP 89031.',
+  subtitle = 'Hyperlocal pages for buyers, sellers, schools, HOA, and ZIP 89031.',
   links = HYPERLOCAL_SERVICE_LINKS,
   excludeHref,
-  limit = 8,
+  limit = 12,
 }: HyperlocalRelatedLinksProps) {
+  const excludeBase = excludeHref ? pathBase(excludeHref) : null;
   const items = links
-    .filter((link) => link.href !== excludeHref)
+    .filter((link) => pathBase(link.href) !== excludeBase)
     .slice(0, limit);
 
   return (
