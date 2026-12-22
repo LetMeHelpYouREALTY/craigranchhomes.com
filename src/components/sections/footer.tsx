@@ -365,7 +365,8 @@ export default function Footer() {
           </p>
           <p className='text-xs text-gray-200'>Equal Housing Opportunity</p>
           <p className='text-xs text-gray-200'>
-            Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC
+            Berkshire Hathaway HomeServices Nevada Properties ·
+            License S.0197614.LLC
           </p>
         </div>
       </div>
