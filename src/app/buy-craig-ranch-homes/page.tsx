@@ -6,11 +6,11 @@ export const revalidate = 604800;
 
 export const metadata = genMetadata({
   title:
-    'Buy Craig Ranch Homes | North Las Vegas 89031 Buyer Agent | Dr. Jan Duffy',
+    'Craig Ranch Homes for Sale | Buy in North Las Vegas 89031',
   description:
-    'Buy a home in Craig Ranch, North Las Vegas with Dr. Jan Duffy. Buyer representation, RealScout alerts, offer strategy, and comps for ZIP 89031. Call (702) 820-5408. Office: 851 W Lone Mountain Rd suite 103.',
+    'Craig Ranch homes for sale in North Las Vegas ZIP 89031. Buyer representation, RealScout alerts, offer strategy, and street-level comps with Dr. Jan Duffy. Call (702) 820-5408.',
   keywords:
-    'buy Craig Ranch homes, Craig Ranch buyer agent, homes for sale Craig Ranch, North Las Vegas 89031 real estate, Dr. Jan Duffy',
+    'craig ranch homes for sale, buy Craig Ranch homes, craig ranch houses for sale, Craig Ranch buyer agent, North Las Vegas 89031 real estate, Dr. Jan Duffy',
   path: '/buy-craig-ranch-homes',
 });
 
@@ -19,8 +19,8 @@ export default function BuyCraigRanchHomesPage() {
     <HyperlocalLanding
       path='/buy-craig-ranch-homes'
       schemaId='buy-craig-ranch-schema'
-      h1='Buy a Home in Craig Ranch, North Las Vegas'
-      intro='Dr. Jan Duffy helps buyers compare Craig Ranch listings by price, square footage, HOA, and commute—then write competitive offers with clear timelines. Call (702) 820-5408.'
+      h1='Craig Ranch Homes for Sale — Buy in North Las Vegas'
+      intro='Dr. Jan Duffy helps buyers compare Craig Ranch homes for sale by price, square footage, HOA, and commute—then write competitive offers with clear timelines. Call (702) 820-5408.'
       directAnswer={{
         question: 'How do I buy a home in Craig Ranch?',
         answer:

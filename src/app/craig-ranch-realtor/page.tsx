@@ -30,11 +30,11 @@ export const revalidate = 604800; // weekly
 
 export const metadata = genMetadata({
   title:
-    'Craig Ranch REALTOR® | Dr. Jan Duffy Real Estate Agent (Las Vegas / North Las Vegas)',
+    'Craig Ranch Real Estate Agent | Dr. Jan Duffy REALTOR®',
   description:
-    'Work with Dr. Jan Duffy, REALTOR® with Berkshire Hathaway HomeServices® Nevada, for expert Craig Ranch real estate services. Specializing in luxury homes, market analysis, and personalized guidance. Office: 851 W Lone Mountain Rd suite 103, North Las Vegas. Call (702) 820-5408.',
+    'Craig Ranch real estate agent Dr. Jan Duffy (S.0197614.LLC) helps buyers and sellers with comps, offers, and listings in North Las Vegas ZIP 89031. BHHS Nevada. Call (702) 820-5408.',
   keywords:
-    'Craig Ranch REALTOR, Craig Ranch real estate agent, Craig Ranch homes, Craig Ranch Las Vegas, North Las Vegas REALTOR, Dr. Jan Duffy',
+    'craig ranch real estate agent, Craig Ranch REALTOR, Craig Ranch homes, North Las Vegas REALTOR, Dr. Jan Duffy, Berkshire Hathaway',
   path: '/craig-ranch-realtor',
 });
 
@@ -79,15 +79,13 @@ export default function CraigRanchRealtorPage() {
             className='mb-4'
           />
           <h1 className='text-4xl md:text-5xl font-bold mb-4'>
-            Craig Ranch REALTOR® Services
+            Craig Ranch Real Estate Agent — Dr. Jan Duffy, REALTOR®
           </h1>
           <p id='aeo-direct-answer' className='text-xl text-gray-200 max-w-3xl'>
-            If you’re buying or selling in <strong>Craig Ranch</strong>, you want a
-            REALTOR® who understands what makes the community valuable, what buyers
-            are comparing right now, and what details change pricing. Dr. Jan Duffy
-            provides local, data-driven guidance for <strong>Craig Ranch</strong>{' '}
-            homes—so you can make confident decisions and move on the right
-            timeline.
+            Looking for a <strong>Craig Ranch real estate agent</strong>? Dr. Jan
+            Duffy (Nevada license S.0197614.LLC) helps buyers and sellers compare
+            comps, HOA details, and timelines in North Las Vegas ZIP 89031—so you
+            can move with clear numbers, not portal averages.
           </p>
         </div>
       </div>

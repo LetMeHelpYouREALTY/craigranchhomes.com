@@ -23,11 +23,12 @@ const baseUrl = (
 export const revalidate = 2592000; // monthly
 
 export const metadata = genMetadata({
-  title: 'Craig Ranch HOA Guide | Fees, Rules, and What Buyers Ask',
+  title:
+    'Craig Ranch Community Association & HOA Guide | Fees, Rules, Resale',
   description:
-    'Complete Craig Ranch HOA guide: fees, rules, restrictions, and what buyers should know. Learn about HOA responsibilities, amenities covered, and how HOA details affect home values and transactions. Call (702) 820-5408.',
+    'Craig Ranch community association (HOA) guide: fees, CC&Rs, rules, and Nevada resale packages. Verify which association covers your address before you buy or list. Call (702) 820-5408.',
   keywords:
-    'Craig Ranch HOA, Craig Ranch HOA fees, Craig Ranch rules, Craig Ranch resale package, Craig Ranch real estate agent, Dr. Jan Duffy REALTOR',
+    'Craig Ranch community association, Craig Ranch HOA, Craig Ranch HOA fees, Craig Ranch rules, Craig Ranch resale package, Craig Ranch real estate agent, Dr. Jan Duffy REALTOR',
   path: '/craig-ranch-hoa',
 });
 
@@ -35,6 +36,11 @@ export default function CraigRanchHoaPage() {
   const nap = SITE_NAP;
 
   const faqs = [
+    {
+      question: 'What is the Craig Ranch community association?',
+      answer:
+        '“Craig Ranch community association” usually means the homeowners association (HOA) or common-interest community tied to a specific Craig Ranch subdivision or collection. Rules, dues, and amenities can differ by address—so we confirm the governing association for the parcel you are buying or selling, not a single valley-wide board.',
+    },
     {
       question: 'Do all Craig Ranch homes have an HOA?',
       answer:
@@ -67,19 +73,25 @@ export default function CraigRanchHoaPage() {
       <div className='bg-linear-to-r from-[#0A2540] to-[#3A8DDE] text-white py-16'>
         <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
           <Breadcrumbs
-            items={[{ name: 'Home', href: '/' }, { name: 'Craig Ranch HOA', href: '/craig-ranch-hoa' }]}
+            items={[
+              { name: 'Home', href: '/' },
+              {
+                name: 'Craig Ranch Community Association & HOA',
+                href: '/craig-ranch-hoa',
+              },
+            ]}
             tone='light'
             className='mb-4'
           />
           <h1 className='text-4xl md:text-5xl font-bold mb-4'>
-            Craig Ranch HOA Guide
+            Craig Ranch Community Association &amp; HOA Guide
           </h1>
           <p id='aeo-direct-answer' className='text-xl text-gray-200 max-w-3xl'>
-            HOA details can change the outcome of a <strong>Craig Ranch</strong>{' '}
-            transaction—especially for buyers who have specific needs (parking,
-            exterior changes, rentals, and maintenance expectations). This guide
-            covers what to ask, what to review, and how to keep a Craig Ranch deal
-            smooth.
+            Community association and HOA details can change the outcome of a{' '}
+            <strong>Craig Ranch</strong> transaction—especially for buyers who
+            care about parking, exterior changes, rentals, and maintenance
+            expectations. This guide covers what to ask, what to review, and how
+            to keep a Craig Ranch deal smooth.
           </p>
         </div>
       </div>
@@ -129,18 +141,19 @@ export default function CraigRanchHoaPage() {
       <section className='py-16 bg-[#F7F9FC]'>
         <div className='max-w-4xl mx-auto px-4 sm:px-6 lg:px-8'>
           <h2 className='text-3xl font-bold text-[#0A2540] mb-6'>
-            What buyers should review for a Craig Ranch HOA
+            What buyers should review for a Craig Ranch community association
           </h2>
           <h3 className='text-xl font-semibold text-[#0A2540] mb-3'>
             Nevada resale package checklist
           </h3>
           <p className='text-gray-700 leading-relaxed mb-4'>
-            When an association applies, Nevada CIC transactions commonly rely
-            on a resale package with governing documents, financials, and
-            statements of assessments. Confirm the exact contents and fees with
-            the association or a qualified professional for the parcel you are
-            buying—do not assume one Craig Ranch street matches another. See the
-            Nevada Real Estate Division overview of{' '}
+            When a community association (HOA / CIC) applies, Nevada
+            transactions commonly rely on a resale package with governing
+            documents, financials, and statements of assessments. Confirm the
+            exact contents and fees with the association or a qualified
+            professional for the parcel you are buying—do not assume one Craig
+            Ranch street matches another. See the Nevada Real Estate Division
+            overview of{' '}
             <a
               href='https://red.nv.gov/uploadedfiles/rednvgov/Content/CIC/Program_Training/Flowcharts/what-to-include-in-a-resale-package.pdf'
               target='_blank'
@@ -261,11 +274,11 @@ export default function CraigRanchHoaPage() {
       <section className='py-16 bg-linear-to-r from-[#0A2540] to-[#3A8DDE] text-white'>
         <div className='max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center'>
           <h2 className='text-3xl font-bold mb-4'>
-            Have a Craig Ranch HOA question?
+            Have a Craig Ranch community association question?
           </h2>
           <p className='text-xl text-gray-200 mb-8'>
-            Call {nap.phoneDisplay} and we’ll clarify what to verify for your specific
-            Craig Ranch address.
+            Call {nap.phoneDisplay} and we&apos;ll clarify what to verify for
+            your specific Craig Ranch address.
           </p>
           <div className='flex flex-col sm:flex-row gap-4 justify-center'>
             <Button asChild size='lg' className='bg-[#16B286] hover:bg-[#15A276] text-white'>
@@ -287,22 +300,28 @@ export default function CraigRanchHoaPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify([
             generateWebPageSchema({
-              name: 'Craig Ranch HOA Guide',
+              name: 'Craig Ranch Community Association & HOA Guide',
               description:
-                'A practical Craig Ranch HOA guide for buyers and sellers: what to ask, what to review, and how HOA details affect a transaction.',
+                'A practical Craig Ranch community association and HOA guide for buyers and sellers: what to ask, what to review, and how association details affect a transaction.',
               url: `${baseUrl}/craig-ranch-hoa`,
               breadcrumb: [
                 { name: 'Home', url: baseUrl },
-                { name: 'Craig Ranch HOA', url: `${baseUrl}/craig-ranch-hoa` },
+                {
+                  name: 'Craig Ranch Community Association & HOA',
+                  url: `${baseUrl}/craig-ranch-hoa`,
+                },
               ],
             }),
             generateBreadcrumbSchema([
               { name: 'Home', url: baseUrl },
-              { name: 'Craig Ranch HOA', url: `${baseUrl}/craig-ranch-hoa` },
+              {
+                name: 'Craig Ranch Community Association & HOA',
+                url: `${baseUrl}/craig-ranch-hoa`,
+              },
             ]),
             generateSpeakableSchema({
               url: `${baseUrl}/craig-ranch-hoa`,
-              name: 'Craig Ranch HOA Guide',
+              name: 'Craig Ranch Community Association & HOA Guide',
             }),
             generateFAQPageSchema(faqs),
           ]),

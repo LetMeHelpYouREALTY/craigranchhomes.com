@@ -49,11 +49,11 @@ const baseUrl = (
 export const revalidate = 1800; // 30 minutes
 
 export const metadata = genMetadata({
-  title: 'Homes for Sale in Craig Ranch, Las Vegas | Craig Ranch Homes',
+  title: 'Craig Ranch Houses for Sale | Homes in North Las Vegas',
   description:
-    "Browse homes for sale in Craig Ranch, Las Vegas, with Dr. Jan Duffy. The August 2026 snapshot showed values from $370K to $1.8M and an average value of $428K. The listing grid is office inventory across the valley. Call (702) 820-5408.",
+    'Browse Craig Ranch houses and homes for sale in North Las Vegas with Dr. Jan Duffy. August 2026 snapshot: values about $370K–$1.8M (avg near $428K). Filter the office inventory for Craig Ranch. Call (702) 820-5408.',
   keywords:
-    'homes for sale Craig Ranch, Las Vegas homes, luxury homes for sale, Craig Ranch real estate, North Las Vegas homes, property listings, real estate agent Las Vegas',
+    'craig ranch houses, craig ranch homes for sale, craig homes, Las Vegas homes, Craig Ranch real estate, North Las Vegas homes, property listings, Dr. Jan Duffy',
   path: '/homes',
 });
 
@@ -71,14 +71,15 @@ export default function HomesPage() {
             className='mb-4'
           />
           <h1 className='text-4xl md:text-5xl font-bold mb-4'>
-            Homes for Sale in Craig Ranch
+            Craig Ranch Houses &amp; Homes for Sale
           </h1>
           <p id='aeo-direct-answer' className='text-xl text-gray-200 max-w-3xl'>
-            Search Craig Ranch and ZIP 89031 with Dr. Jan Duffy, REALTOR®. The
-            August 2026 snapshot showed values from about $370K–$1.8M (average
-            near $428K). The widget below is office inventory across the Las
-            Vegas Valley—not a Craig Ranch-only MLS feed—so filter for Craig
-            Ranch / 89031, then we pull street-level comps for your shortlist.
+            Search Craig Ranch houses and homes in ZIP 89031 with Dr. Jan Duffy,
+            REALTOR®. The August 2026 snapshot showed values from about
+            $370K–$1.8M (average near $428K). The widget below is office
+            inventory across the Las Vegas Valley—not a Craig Ranch-only MLS
+            feed—so filter for Craig Ranch / 89031, then we pull street-level
+            comps for your shortlist.
           </p>
         </div>
       </div>

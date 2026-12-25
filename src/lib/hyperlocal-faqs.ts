@@ -216,6 +216,11 @@ export const MARKET_INSIGHTS_FAQS: ReadonlyArray<FaqItem> = [
 
 export const COMMUNITY_PAGE_FAQS: ReadonlyArray<FaqItem> = [
   {
+    question: 'Who built Craig Ranch—is it a Century Communities community?',
+    answer:
+      'Yes. Century Communities developed Craig Ranch in North Las Vegas with collections commonly including Mohave, Essence, Serenity, Olympic, and Monarch. Floor plans often range from about 1,519–2,638 sq ft—confirm the MLS listing for the exact plan and HOA.',
+  },
+  {
     question: 'What should buyers know about living in Craig Ranch?',
     answer:
       'Craig Ranch is a master-planned community in North Las Vegas with the 170-acre Craig Ranch Regional Park, about 5 miles of trails, and homes commonly from 1,519–2,638 sq ft. Confirm HOA rules and school assignment for each listing.',
@@ -242,6 +247,11 @@ export const CONTACT_PAGE_FAQS: ReadonlyArray<FaqItem> = [
 
 export const HOMES_PAGE_FAQS: ReadonlyArray<FaqItem> = [
   {
+    question: 'Where can I browse Craig Ranch houses for sale?',
+    answer:
+      'Use this Craig Ranch houses and homes hub to filter office inventory, then call (702) 820-5408 for street-level comps, HOA confirmation, and showing access in ZIP 89031.',
+  },
+  {
     question: 'How often are Craig Ranch listings updated on this site?',
     answer:
       'Listing widgets refresh from MLS/RealScout feeds. For the newest Craig Ranch inventory, set alerts or call (702) 820-5408 so you are notified when matching homes hit the market.',
@@ -258,7 +268,12 @@ export const NEIGHBORHOOD_GUIDE_FAQS: ReadonlyArray<FaqItem> = [
   {
     question: 'What defines the Craig Ranch neighborhood for home buyers?',
     answer:
-      'Craig Ranch is a North Las Vegas master-planned community in ZIP 89031 with a 170-acre regional park, about 5 miles of trails, and homes commonly ranging from 1,519–2,638 sq ft. Buyers compare park proximity, HOA dues, and verified school assignment when choosing a street.',
+      'Craig Ranch is a North Las Vegas master-planned community in ZIP 89031 with a 170-acre regional park, about 5 miles of trails, and houses commonly ranging from 1,519–2,638 sq ft. Buyers compare park proximity, HOA dues, and verified school assignment when choosing a street.',
+  },
+  {
+    question: 'What kinds of Craig Ranch houses are in the community?',
+    answer:
+      'Inventory commonly includes single-family plans from Century Communities collections plus attached or townhome-style product in some pockets. Compare square footage, lot type, parking, and association rules—then confirm the MLS listing for the address you want to tour.',
   },
   {
     question: 'What amenities sit inside Craig Ranch?',
@@ -268,7 +283,7 @@ export const NEIGHBORHOOD_GUIDE_FAQS: ReadonlyArray<FaqItem> = [
   {
     question: 'How do I start a Craig Ranch home search after reading this guide?',
     answer:
-      'Call (702) 820-5408 or open the homes hub for office inventory, then filter by square footage, bed count, and commute. Dr. Jan Duffy pairs the lifestyle facts on this page with live comps before you tour.',
+      'Call (702) 820-5408 or open the Craig Ranch houses hub for office inventory, then filter by square footage, bed count, and commute. Dr. Jan Duffy pairs the lifestyle facts on this page with live comps before you tour.',
   },
 ];
 

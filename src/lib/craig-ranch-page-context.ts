@@ -38,11 +38,12 @@ export const REALTOR_CONTEXT: PageContextBlock = {
 };
 
 export const HOA_CONTEXT: PageContextBlock = {
-  heading: 'Craig Ranch HOA due diligence that belongs in every offer',
+  heading:
+    'Craig Ranch community association due diligence that belongs in every offer',
   paragraphs: [
-    'Not every Craig Ranch address shares the same association rules. Before you buy or list, we confirm whether an HOA applies, what dues cover, and which documents belong in the resale package.',
+    'Not every Craig Ranch address shares the same community association rules. Before you buy or list, we confirm whether an HOA / CIC applies, what dues cover, and which documents belong in the resale package.',
     'Buyers should review CC&Rs, architectural guidelines, rental restrictions, and fees that affect monthly payment. Sellers should gather the package early so launch timing does not stall on document delays.',
-    'HOA findings feed offer terms: repair credits, rental plans for investors, and timelines for architectural approval if exterior work is planned after closing.',
+    'Association findings feed offer terms: repair credits, rental plans for investors, and timelines for architectural approval if exterior work is planned after closing.',
   ],
 };
 
